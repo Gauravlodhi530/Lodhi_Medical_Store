@@ -1,0 +1,88 @@
+/* src/styles/design-tokens.css */
+:root {
+  /* Exact User-Specified Color Palette */
+  --color-primary: #3E8A5F;               /* Primary: Main light background */
+  --color-secondary: #04353D;             /* Secondary: Deep blue */
+  --color-background-main: #D8D7D3;       /* Main background */
+  --color-text-main: #1F2937;             /* Main text */
+  --color-text-dark: var(--color-text-main);
+  --color-highlight-discount: #1A2F64;    /* Highlight and discount text */
+  --color-offer-amber: var(--color-highlight-discount);
+  --color-status-success: #15803D;  /* Success status */
+  --color-status-error: #DC2626;  /* Error status */
+  --color-button-color: #0050BD; /* Button color */
+  
+
+  /* Mapped design tokens for seamless website integration */
+  --color-primary-green: var(--color-primary);
+  --color-dark-green: var(--color-primary);
+  --color-medical-green: var(--color-primary);
+  --color-primary-blue: var(--color-primary);
+  --color-dark-blue: var(--color-primary);
+
+  --color-mint: var(--color-secondary);
+  --color-mint-light: var(--color-secondary);
+  --color-mint-subtle: var(--color-secondary);
+  --color-mint-border: var(--color-secondary);
+
+  --color-background: var(--color-background-main);
+  --color-surface: var(--color-background-main);
+  --color-white: var(--color-background-main);
+
+  --color-text-accent: var(--color-highlight-discount);
+  --color-primary-text: var(--color-text-accent);
+  --color-secondary-text: var(--color-text-dark);
+  --color-muted-text: var(--color-text-dark);
+
+  --color-accent-yellow: var(--color-offer-amber);
+  --color-accent-amber: var(--color-offer-amber);
+
+  --color-medical-red: var(--color-status-error);
+  --color-border: var(--color-background-alt);
+  --color-border-subtle: var(--color-background-alt);
+
+  /* Typography */
+  --font-heading: 'Poppins', var(--font-poppins), sans-serif;
+  --font-body: 'Inter', var(--font-inter), sans-serif;
+
+  /* Radii */
+  --radius-sm: 0.375rem;   /* 6px */
+  --radius-md: 0.625rem;   /* 10px */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-xl: 1.5rem;     /* 24px */
+  --radius-2xl: 2rem;      /* 32px */
+
+  /* Gradients using exclusively the specified colors */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-status-success) 100%);
+  --gradient-mint: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-background-alt) 100%);
+  --gradient-hero: linear-gradient(180deg, var(--color-secondary) 0%, var(--color-background-alt) 50%, var(--color-background-main) 100%);
+  --gradient-banner: linear-gradient(135deg, var(--color-primary) 0%, var(--color-status-success) 100%);
+
+  /* Shadows */
+  --shadow-soft: 0 2px 10px -1px color-mix(in srgb, var(--color-secondary) 6%, transparent), 0 1px 3px 0 color-mix(in srgb, var(--color-text-dark) 4%, transparent);
+  --shadow-card: 0 10px 25px -5px color-mix(in srgb, var(--color-secondary) 8%, transparent), 0 4px 6px -2px color-mix(in srgb, var(--color-text-dark) 3%, transparent);
+  --shadow-hover: 0 20px 30px -10px color-mix(in srgb, var(--color-secondary) 14%, transparent), 0 8px 12px -4px color-mix(in srgb, var(--color-text-dark) 5%, transparent);
+}
+
+.glass {
+  backdrop-filter: blur(14px);
+  background: color-mix(in srgb, var(--color-background-main) 92%, transparent);
+  border: 1px solid var(--color-border);
+}
+
+/* Dark mode fallback aligning with the palette */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--color-background-main);
+    --color-surface: var(--color-background-main);
+    --color-primary-text: var(--color-text-accent);
+    --color-secondary-text: var(--color-text-dark);
+    --color-muted-text: var(--color-text-dark);
+    --color-border: var(--color-background-alt);
+    --color-border-subtle: var(--color-background-alt);
+  }
+  .glass {
+    background: color-mix(in srgb, var(--color-background-main) 92%, transparent);
+    border: 1px solid var(--color-border);
+  }
+}
