@@ -79,7 +79,7 @@ export function Contact({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" })
                       <p className="font-poppins font-semibold text-[var(--color-text-dark)] text-base mb-1">Opening Hours</p>
                       <p className="text-[var(--color-text-dark)]/80 text-sm">
                         Monday - Sunday<br />
-                        8:00 AM - 11:00 PM
+                        7:00 AM - 11:00 PM
                       </p>
                     </div>
                   </div>

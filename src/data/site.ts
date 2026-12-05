@@ -9,7 +9,7 @@ export const BUSINESS_ADDRESS = `${STREET_ADDRESS}, Faridabad, Haryana 121005, I
 export const GOOGLE_MAPS_URL =
   "https://maps.app.goo.gl/NAdTty8zaDkchELa6";
 export const BUSINESS_HOURS = {
-  opens: "08:00",
+  opens: "07:00",
   closes: "23:00",
 };
 

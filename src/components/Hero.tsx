@@ -53,7 +53,7 @@ export function Hero() {
               <Clock className="w-3.5 h-3.5 text-(--color-primary)" />
               <span>Store hours</span>
               <span className="text-(--color-primary)/40">•</span>
-              <span className="text-(--color-primary) font-semibold">8:00 AM - 11:00 PM</span>
+              <span className="text-(--color-primary) font-semibold">7:00 AM - 11:00 PM</span>
             </motion.div>
 
             {/* Primary Headline */}

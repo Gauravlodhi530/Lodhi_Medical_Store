@@ -55,8 +55,8 @@ export const metadata: Metadata = {
       "Medicines, healthcare products and local delivery enquiries near Chacha Chowk, Faridabad.",
     images: ["/lodhi-medical-store-faridabad.webp"],
   },
-  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,
 };
 

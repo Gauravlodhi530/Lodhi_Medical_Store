@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     question: "What are your store timings?",
-    answer: "The current site listing shows daily hours of 8:00 AM to 11:00 PM. Please confirm the hours with the store before travelling.",
+    answer: "The current site listing shows daily hours of 7:00 AM to 11:00 PM. Please confirm the hours with the store before travelling.",
   },
   {
     question: "Can I return medicines?",

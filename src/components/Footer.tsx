@@ -140,7 +140,7 @@ export function Footer() {
                   className="h-4 w-4 shrink-0 text-[#ffc928]"
                   aria-hidden="true"
                 />
-                <span>Open Daily: 8:00 AM – 11:00 PM</span>
+                <span>Open Daily: 7:00 AM – 11:00 PM</span>
               </li>
             </ul>
           </div>
